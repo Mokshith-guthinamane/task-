@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report #{{ report.id }} - THAIYARI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .report-view-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 120px 20px 50px;
+            min-height: 100vh;
+        }
+
+        .report-header {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .report-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1.5rem;
+        }
+
+        .report-title h1 {
+            font-size: 2rem;
+            color: white;
+            margin: 0;
+        }
+
+        .report-id {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .score-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .score-excellent-bg {
+            background: radial-gradient(circle, rgba(34, 197, 94, 0.2), transparent);
+            border: 3px solid #22c55e;
+            color: #22c55e;
+        }
+
+        .score-good-bg {
+            background: radial-gradient(circle, rgba(234, 179, 8, 0.2), transparent);
+            border: 3px solid #eab308;
+            color: #eab308;
+        }
+
+        .score-fair-bg {
+            background: radial-gradient(circle, rgba(239, 68, 68, 0.2), transparent);
+            border: 3px solid #ef4444;
+            color: #ef4444;
+        }
+
+        .report-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            color: #94a3b8;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .meta-value {
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-download {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+        }
+
+        .btn-back {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-back:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .qa-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .qa-section h2 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .qa-item {
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid transparent;
+        }
+
+        .qa-item.excellent {
+            border-left-color: #22c55e;
+        }
+
+        .qa-item.good {
+            border-left-color: #eab308;
+        }
+
+        .qa-item.fair {
+            border-left-color: #ef4444;
+        }
+
+        .qa-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+
+        .qa-number {
+            font-size: 0.9rem;
+            color: #4f46e5;
+            font-weight: 700;
+        }
+
+        .qa-score {
+            padding: 0.3rem 0.8rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .score-badge-excellent {
+            background: rgba(34, 197, 94, 0.2);
+            color: #22c55e;
+        }
+
+        .score-badge-good {
+            background: rgba(234, 179, 8, 0.2);
+            color: #eab308;
+        }
+
+        .score-badge-fair {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+        }
+
+        .question-text {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .answer-section {
+            margin-bottom: 1rem;
+        }
+
+        .section-label {
+            color: #94a3b8;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .section-content {
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .feedback {
+            padding: 1rem;
+            background: rgba(79, 70, 229, 0.1);
+            border-radius: 8px;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .model-answer {
+            padding: 1rem;
+            background: rgba(5, 150, 105, 0.1);
+            border-radius: 8px;
+            color: #a7f3d0;
+            line-height: 1.6;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <div class="report-view-container">
+        <div class="report-header">
+            <div class="report-title">
+                <div>
+                    <h1>{{ report['job_field'] }}</h1>
+                    <div class="report-id">Report #{{ report['id'] }} • {{ report['created_at'] }}</div>
+                </div>
+                <div
+                    class="score-circle {% if report['percentage'] >= 80 %}score-excellent-bg{% elif report['percentage'] >= 60 %}score-good-bg{% else %}score-fair-bg{% endif %}">
+                    {{ "%.1f"|format(report['percentage']) }}%
+                </div>
+            </div>
+
+            <div class="report-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Total Score</span>
+                    <span class="meta-value">{{ report['total_score'] }} / {{ report['max_score'] }}</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Performance</span>
+                    <span class="meta-value">
+                        {% if report['percentage'] >= 80 %}Excellent 🎉
+                        {% elif report['percentage'] >= 60 %}Good 👍
+                        {% else %}Needs Improvement 📚
+                        {% endif %}
+                    </span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="/download_report/{{ report['id'] }}" class="btn btn-download">📄 Download PDF Report</a>
+                <a href="/reports" class="btn btn-back">← Back to All Reports</a>
+            </div>
+        </div>
+
+        <div class="qa-section">
+            <h2>📝 Question-by-Question Breakdown</h2>
+
+            {% for item in report['history'] %}
+            {% set score_class = 'excellent' if item['score'] >= 7 else ('good' if item['score'] >= 4 else 'fair') %}
+            {% set badge_class = 'score-badge-excellent' if item['score'] >= 7 else ('score-badge-good' if item['score']
+            >= 4 else 'score-badge-fair') %}
+
+            <div class="qa-item {{ score_class }}">
+                <div class="qa-header">
+                    <span class="qa-number">
+                        {% if item['type'] == 'intro' %}
+                        INTRODUCTION
+                        {% else %}
+                        QUESTION {{ loop.index - 1 if report['history'][0]['type'] == 'intro' else loop.index }}
+                        {% endif %}
+                    </span>
+                    <span class="qa-score {{ badge_class }}">{{ item['score'] }}/10</span>
+                </div>
+
+                {% if item['type'] == 'question' %}
+                <div class="question-text">{{ item['question'] }}</div>
+                {% endif %}
+
+                <div class="answer-section">
+                    <div class="section-label">Your Answer:</div>
+                    <div class="section-content">
+                        {{ item.get('user_answer') or item.get('user_input', 'No answer provided') }}
+                    </div>
+                </div>
+
+                <div class="feedback">
+                    <strong>Feedback:</strong> {{ item['feedback'] }}
+                </div>
+
+                {% if item.get('model_answer') %}
+                <div class="model-answer">
+                    <strong>💡 Ideal Answer:</strong> {{ item['model_answer'] }}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+
+</html>

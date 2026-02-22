@@ -1,0 +1,1508 @@
+{
+    "Python": [
+        {
+            "question_number": 1,
+            "question": "Explain Variables and Data Types in Python.",
+            "answer": "Variables store data values. Python uses dynamic typing and supports int, float, str, bool, list, tuple, set, and dict."
+        },
+        {
+            "question_number": 2,
+            "question": "Explain List in Python.",
+            "answer": "A list is an ordered, mutable collection allowing duplicate elements, defined using []."
+        },
+        {
+            "question_number": 3,
+            "question": "Explain Tuple in Python.",
+            "answer": "A tuple is an ordered, immutable collection defined using ()."
+        },
+        {
+            "question_number": 4,
+            "question": "Explain Dictionary in Python.",
+            "answer": "A dictionary stores key-value pairs and is defined using {}."
+        },
+        {
+            "question_number": 5,
+            "question": "Explain Set in Python.",
+            "answer": "A set is an unordered collection of unique elements."
+        },
+        {
+            "question_number": 6,
+            "question": "Explain Functions in Python.",
+            "answer": "Functions are reusable blocks of code defined using def keyword."
+        },
+        {
+            "question_number": 7,
+            "question": "Explain Lambda in Python.",
+            "answer": "Lambda is an anonymous function written in a single expression."
+        },
+        {
+            "question_number": 8,
+            "question": "Explain OOP in Python.",
+            "answer": "OOP in Python includes classes, objects, inheritance, polymorphism, and encapsulation."
+        },
+        {
+            "question_number": 9,
+            "question": "Explain Inheritance in Python.",
+            "answer": "Inheritance allows one class to acquire properties of another class."
+        },
+        {
+            "question_number": 10,
+            "question": "Explain Polymorphism in Python.",
+            "answer": "Polymorphism allows methods to behave differently based on objects."
+        },
+        {
+            "question_number": 11,
+            "question": "Explain Encapsulation in Python.",
+            "answer": "Encapsulation binds data and methods together and restricts direct access."
+        },
+        {
+            "question_number": 12,
+            "question": "Explain Exception Handling in Python.",
+            "answer": "Handled using try, except, else, and finally blocks."
+        },
+        {
+            "question_number": 13,
+            "question": "Explain File Handling in Python.",
+            "answer": "Used to read/write files using open(), read(), write(), close()."
+        },
+        {
+            "question_number": 14,
+            "question": "Explain Modules in Python.",
+            "answer": "Modules are Python files that contain reusable code."
+        },
+        {
+            "question_number": 15,
+            "question": "Explain Virtual Environment in Python.",
+            "answer": "Virtual environments isolate project dependencies using venv."
+        },
+        {
+            "question_number": 16,
+            "question": "Explain Decorator in Python.",
+            "answer": "Decorator modifies function behavior using @ syntax."
+        },
+        {
+            "question_number": 17,
+            "question": "Explain Generator in Python.",
+            "answer": "Generator yields values one at a time using yield."
+        },
+        {
+            "question_number": 18,
+            "question": "Explain Iterator in Python.",
+            "answer": "Iterator implements __iter__() and __next__() methods."
+        },
+        {
+            "question_number": 19,
+            "question": "Explain List Comprehension in Python.",
+            "answer": "Concise way to create lists in a single line."
+        },
+        {
+            "question_number": 20,
+            "question": "Explain Multithreading in Python.",
+            "answer": "Allows concurrent threads but limited by GIL."
+        },
+        {
+            "question_number": 21,
+            "question": "Explain Multiprocessing in Python.",
+            "answer": "Runs processes in parallel bypassing GIL."
+        },
+        {
+            "question_number": 22,
+            "question": "Explain GIL in Python.",
+            "answer": "Global Interpreter Lock allows one thread to execute at a time."
+        },
+        {
+            "question_number": 23,
+            "question": "Explain NumPy in Python.",
+            "answer": "Library for numerical operations and arrays."
+        },
+        {
+            "question_number": 24,
+            "question": "Explain Pandas in Python.",
+            "answer": "Library for data manipulation using DataFrames."
+        },
+        {
+            "question_number": 25,
+            "question": "Explain Flask in Python.",
+            "answer": "Lightweight Python web framework."
+        },
+        {
+            "question_number": 26,
+            "question": "Explain Django in Python.",
+            "answer": "High-level Python web framework."
+        },
+        {
+            "question_number": 27,
+            "question": "Explain REST API in Python.",
+            "answer": "API using HTTP methods for communication."
+        },
+        {
+            "question_number": 28,
+            "question": "Explain Variables and Data Types in Python.",
+            "answer": "Variables store data values. Python uses dynamic typing and supports int, float, str, bool, list, tuple, set, and dict."
+        },
+        {
+            "question_number": 29,
+            "question": "Explain List in Python.",
+            "answer": "A list is an ordered, mutable collection allowing duplicate elements, defined using []."
+        },
+        {
+            "question_number": 30,
+            "question": "Explain Tuple in Python.",
+            "answer": "A tuple is an ordered, immutable collection defined using ()."
+        },
+        {
+            "question_number": 31,
+            "question": "Explain Dictionary in Python.",
+            "answer": "A dictionary stores key-value pairs and is defined using {}."
+        },
+        {
+            "question_number": 32,
+            "question": "Explain Set in Python.",
+            "answer": "A set is an unordered collection of unique elements."
+        },
+        {
+            "question_number": 33,
+            "question": "Explain Functions in Python.",
+            "answer": "Functions are reusable blocks of code defined using def keyword."
+        },
+        {
+            "question_number": 34,
+            "question": "Explain Lambda in Python.",
+            "answer": "Lambda is an anonymous function written in a single expression."
+        },
+        {
+            "question_number": 35,
+            "question": "Explain OOP in Python.",
+            "answer": "OOP in Python includes classes, objects, inheritance, polymorphism, and encapsulation."
+        },
+        {
+            "question_number": 36,
+            "question": "Explain Inheritance in Python.",
+            "answer": "Inheritance allows one class to acquire properties of another class."
+        },
+        {
+            "question_number": 37,
+            "question": "Explain Polymorphism in Python.",
+            "answer": "Polymorphism allows methods to behave differently based on objects."
+        },
+        {
+            "question_number": 38,
+            "question": "Explain Encapsulation in Python.",
+            "answer": "Encapsulation binds data and methods together and restricts direct access."
+        },
+        {
+            "question_number": 39,
+            "question": "Explain Exception Handling in Python.",
+            "answer": "Handled using try, except, else, and finally blocks."
+        },
+        {
+            "question_number": 40,
+            "question": "Explain File Handling in Python.",
+            "answer": "Used to read/write files using open(), read(), write(), close()."
+        },
+        {
+            "question_number": 41,
+            "question": "Explain Modules in Python.",
+            "answer": "Modules are Python files that contain reusable code."
+        },
+        {
+            "question_number": 42,
+            "question": "Explain Virtual Environment in Python.",
+            "answer": "Virtual environments isolate project dependencies using venv."
+        },
+        {
+            "question_number": 43,
+            "question": "Explain Decorator in Python.",
+            "answer": "Decorator modifies function behavior using @ syntax."
+        },
+        {
+            "question_number": 44,
+            "question": "Explain Generator in Python.",
+            "answer": "Generator yields values one at a time using yield."
+        },
+        {
+            "question_number": 45,
+            "question": "Explain Iterator in Python.",
+            "answer": "Iterator implements __iter__() and __next__() methods."
+        },
+        {
+            "question_number": 46,
+            "question": "Explain List Comprehension in Python.",
+            "answer": "Concise way to create lists in a single line."
+        },
+        {
+            "question_number": 47,
+            "question": "Explain Multithreading in Python.",
+            "answer": "Allows concurrent threads but limited by GIL."
+        },
+        {
+            "question_number": 48,
+            "question": "Explain Multiprocessing in Python.",
+            "answer": "Runs processes in parallel bypassing GIL."
+        },
+        {
+            "question_number": 49,
+            "question": "Explain GIL in Python.",
+            "answer": "Global Interpreter Lock allows one thread to execute at a time."
+        },
+        {
+            "question_number": 50,
+            "question": "Explain NumPy in Python.",
+            "answer": "Library for numerical operations and arrays."
+        },
+        {
+            "question_number": 51,
+            "question": "Explain Pandas in Python.",
+            "answer": "Library for data manipulation using DataFrames."
+        },
+        {
+            "question_number": 52,
+            "question": "Explain Flask in Python.",
+            "answer": "Lightweight Python web framework."
+        },
+        {
+            "question_number": 53,
+            "question": "Explain Django in Python.",
+            "answer": "High-level Python web framework."
+        },
+        {
+            "question_number": 54,
+            "question": "Explain REST API in Python.",
+            "answer": "API using HTTP methods for communication."
+        },
+        {
+            "question_number": 55,
+            "question": "Explain Variables and Data Types in Python.",
+            "answer": "Variables store data values. Python uses dynamic typing and supports int, float, str, bool, list, tuple, set, and dict."
+        },
+        {
+            "question_number": 56,
+            "question": "Explain List in Python.",
+            "answer": "A list is an ordered, mutable collection allowing duplicate elements, defined using []."
+        },
+        {
+            "question_number": 57,
+            "question": "Explain Tuple in Python.",
+            "answer": "A tuple is an ordered, immutable collection defined using ()."
+        },
+        {
+            "question_number": 58,
+            "question": "Explain Dictionary in Python.",
+            "answer": "A dictionary stores key-value pairs and is defined using {}."
+        },
+        {
+            "question_number": 59,
+            "question": "Explain Set in Python.",
+            "answer": "A set is an unordered collection of unique elements."
+        },
+        {
+            "question_number": 60,
+            "question": "Explain Functions in Python.",
+            "answer": "Functions are reusable blocks of code defined using def keyword."
+        },
+        {
+            "question_number": 61,
+            "question": "Explain Lambda in Python.",
+            "answer": "Lambda is an anonymous function written in a single expression."
+        },
+        {
+            "question_number": 62,
+            "question": "Explain OOP in Python.",
+            "answer": "OOP in Python includes classes, objects, inheritance, polymorphism, and encapsulation."
+        },
+        {
+            "question_number": 63,
+            "question": "Explain Inheritance in Python.",
+            "answer": "Inheritance allows one class to acquire properties of another class."
+        },
+        {
+            "question_number": 64,
+            "question": "Explain Polymorphism in Python.",
+            "answer": "Polymorphism allows methods to behave differently based on objects."
+        },
+        {
+            "question_number": 65,
+            "question": "Explain Encapsulation in Python.",
+            "answer": "Encapsulation binds data and methods together and restricts direct access."
+        },
+        {
+            "question_number": 66,
+            "question": "Explain Exception Handling in Python.",
+            "answer": "Handled using try, except, else, and finally blocks."
+        },
+        {
+            "question_number": 67,
+            "question": "Explain File Handling in Python.",
+            "answer": "Used to read/write files using open(), read(), write(), close()."
+        },
+        {
+            "question_number": 68,
+            "question": "Explain Modules in Python.",
+            "answer": "Modules are Python files that contain reusable code."
+        },
+        {
+            "question_number": 69,
+            "question": "Explain Virtual Environment in Python.",
+            "answer": "Virtual environments isolate project dependencies using venv."
+        },
+        {
+            "question_number": 70,
+            "question": "Explain Decorator in Python.",
+            "answer": "Decorator modifies function behavior using @ syntax."
+        },
+        {
+            "question_number": 71,
+            "question": "Explain Generator in Python.",
+            "answer": "Generator yields values one at a time using yield."
+        },
+        {
+            "question_number": 72,
+            "question": "Explain Iterator in Python.",
+            "answer": "Iterator implements __iter__() and __next__() methods."
+        },
+        {
+            "question_number": 73,
+            "question": "Explain List Comprehension in Python.",
+            "answer": "Concise way to create lists in a single line."
+        },
+        {
+            "question_number": 74,
+            "question": "Explain Multithreading in Python.",
+            "answer": "Allows concurrent threads but limited by GIL."
+        },
+        {
+            "question_number": 75,
+            "question": "Explain Multiprocessing in Python.",
+            "answer": "Runs processes in parallel bypassing GIL."
+        },
+        {
+            "question_number": 76,
+            "question": "Explain GIL in Python.",
+            "answer": "Global Interpreter Lock allows one thread to execute at a time."
+        },
+        {
+            "question_number": 77,
+            "question": "Explain NumPy in Python.",
+            "answer": "Library for numerical operations and arrays."
+        },
+        {
+            "question_number": 78,
+            "question": "Explain Pandas in Python.",
+            "answer": "Library for data manipulation using DataFrames."
+        },
+        {
+            "question_number": 79,
+            "question": "Explain Flask in Python.",
+            "answer": "Lightweight Python web framework."
+        },
+        {
+            "question_number": 80,
+            "question": "Explain Django in Python.",
+            "answer": "High-level Python web framework."
+        },
+        {
+            "question_number": 81,
+            "question": "Explain REST API in Python.",
+            "answer": "API using HTTP methods for communication."
+        },
+        {
+            "question_number": 82,
+            "question": "Explain Variables and Data Types in Python.",
+            "answer": "Variables store data values. Python uses dynamic typing and supports int, float, str, bool, list, tuple, set, and dict."
+        },
+        {
+            "question_number": 83,
+            "question": "Explain List in Python.",
+            "answer": "A list is an ordered, mutable collection allowing duplicate elements, defined using []."
+        },
+        {
+            "question_number": 84,
+            "question": "Explain Tuple in Python.",
+            "answer": "A tuple is an ordered, immutable collection defined using ()."
+        },
+        {
+            "question_number": 85,
+            "question": "Explain Dictionary in Python.",
+            "answer": "A dictionary stores key-value pairs and is defined using {}."
+        },
+        {
+            "question_number": 86,
+            "question": "Explain Set in Python.",
+            "answer": "A set is an unordered collection of unique elements."
+        },
+        {
+            "question_number": 87,
+            "question": "Explain Functions in Python.",
+            "answer": "Functions are reusable blocks of code defined using def keyword."
+        },
+        {
+            "question_number": 88,
+            "question": "Explain Lambda in Python.",
+            "answer": "Lambda is an anonymous function written in a single expression."
+        },
+        {
+            "question_number": 89,
+            "question": "Explain OOP in Python.",
+            "answer": "OOP in Python includes classes, objects, inheritance, polymorphism, and encapsulation."
+        },
+        {
+            "question_number": 90,
+            "question": "Explain Inheritance in Python.",
+            "answer": "Inheritance allows one class to acquire properties of another class."
+        },
+        {
+            "question_number": 91,
+            "question": "Explain Polymorphism in Python.",
+            "answer": "Polymorphism allows methods to behave differently based on objects."
+        },
+        {
+            "question_number": 92,
+            "question": "Explain Encapsulation in Python.",
+            "answer": "Encapsulation binds data and methods together and restricts direct access."
+        },
+        {
+            "question_number": 93,
+            "question": "Explain Exception Handling in Python.",
+            "answer": "Handled using try, except, else, and finally blocks."
+        },
+        {
+            "question_number": 94,
+            "question": "Explain File Handling in Python.",
+            "answer": "Used to read/write files using open(), read(), write(), close()."
+        },
+        {
+            "question_number": 95,
+            "question": "Explain Modules in Python.",
+            "answer": "Modules are Python files that contain reusable code."
+        },
+        {
+            "question_number": 96,
+            "question": "Explain Virtual Environment in Python.",
+            "answer": "Virtual environments isolate project dependencies using venv."
+        },
+        {
+            "question_number": 97,
+            "question": "Explain Decorator in Python.",
+            "answer": "Decorator modifies function behavior using @ syntax."
+        },
+        {
+            "question_number": 98,
+            "question": "Explain Generator in Python.",
+            "answer": "Generator yields values one at a time using yield."
+        },
+        {
+            "question_number": 99,
+            "question": "Explain Iterator in Python.",
+            "answer": "Iterator implements __iter__() and __next__() methods."
+        },
+        {
+            "question_number": 100,
+            "question": "Explain List Comprehension in Python.",
+            "answer": "Concise way to create lists in a single line."
+        }
+    ],
+    "Java": [
+        {
+            "question_number": 1,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 2,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 3,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 4,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 5,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 6,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 7,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 8,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 9,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 10,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 11,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 12,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 13,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 14,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 15,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 16,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 17,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 18,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 19,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 20,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 21,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 22,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 23,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 24,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 25,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 26,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 27,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 28,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 29,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 30,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 31,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 32,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 33,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 34,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 35,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 36,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 37,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 38,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 39,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 40,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 41,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 42,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 43,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 44,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 45,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 46,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 47,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 48,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 49,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 50,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 51,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 52,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 53,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 54,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 55,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 56,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 57,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 58,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 59,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 60,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 61,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 62,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 63,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 64,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 65,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 66,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 67,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 68,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 69,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 70,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 71,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 72,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 73,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 74,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 75,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 76,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 77,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 78,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 79,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 80,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 81,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 82,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 83,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 84,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        },
+        {
+            "question_number": 85,
+            "question": "Explain Inheritance in Java.",
+            "answer": "Subclass inherits properties using extends keyword."
+        },
+        {
+            "question_number": 86,
+            "question": "Explain Polymorphism in Java.",
+            "answer": "Method overloading and overriding enable polymorphism."
+        },
+        {
+            "question_number": 87,
+            "question": "Explain Encapsulation in Java.",
+            "answer": "Private variables with public getters/setters."
+        },
+        {
+            "question_number": 88,
+            "question": "Explain Abstraction in Java.",
+            "answer": "Implemented using abstract classes and interfaces."
+        },
+        {
+            "question_number": 89,
+            "question": "Explain Interface in Java.",
+            "answer": "Defines methods that implementing classes must override."
+        },
+        {
+            "question_number": 90,
+            "question": "Explain Exception Handling in Java.",
+            "answer": "Managed using try, catch, finally, throw, throws."
+        },
+        {
+            "question_number": 91,
+            "question": "Explain Collections Framework in Java.",
+            "answer": "Provides List, Set, Map implementations."
+        },
+        {
+            "question_number": 92,
+            "question": "Explain Multithreading in Java.",
+            "answer": "Implemented using Thread class or Runnable interface."
+        },
+        {
+            "question_number": 93,
+            "question": "Explain Synchronization in Java.",
+            "answer": "Controls thread access to shared resources."
+        },
+        {
+            "question_number": 94,
+            "question": "Explain Garbage Collection in Java.",
+            "answer": "Automatically removes unused objects."
+        },
+        {
+            "question_number": 95,
+            "question": "Explain String in Java.",
+            "answer": "Immutable sequence of characters stored in string pool."
+        },
+        {
+            "question_number": 96,
+            "question": "Explain JDBC in Java.",
+            "answer": "API to connect Java with databases."
+        },
+        {
+            "question_number": 97,
+            "question": "Explain JVM in Java.",
+            "answer": "Java Virtual Machine executes bytecode and ensures platform independence."
+        },
+        {
+            "question_number": 98,
+            "question": "Explain JDK in Java.",
+            "answer": "Java Development Kit provides tools to develop Java applications."
+        },
+        {
+            "question_number": 99,
+            "question": "Explain JRE in Java.",
+            "answer": "Java Runtime Environment provides libraries and JVM to run applications."
+        },
+        {
+            "question_number": 100,
+            "question": "Explain OOP in Java.",
+            "answer": "Java supports encapsulation, inheritance, polymorphism, abstraction."
+        }
+    ],
+    "Software_Engineering": [
+        {
+            "question_number": 1,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 2,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 3,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 4,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 5,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 6,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 7,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 8,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 9,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 10,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 11,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 12,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 13,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 14,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 15,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 16,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 17,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 18,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 19,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 20,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 21,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 22,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 23,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 24,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 25,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 26,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 27,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 28,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 29,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 30,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 31,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 32,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 33,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 34,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 35,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 36,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 37,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 38,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 39,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 40,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 41,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 42,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 43,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 44,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 45,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 46,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 47,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 48,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 49,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 50,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 51,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 52,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 53,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 54,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 55,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 56,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 57,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 58,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 59,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 60,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 61,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 62,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 63,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 64,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 65,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 66,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 67,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 68,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 69,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 70,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 71,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 72,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 73,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 74,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 75,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 76,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 77,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 78,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 79,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 80,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 81,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 82,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 83,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 84,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 85,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 86,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 87,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        },
+        {
+            "question_number": 88,
+            "question": "Explain System Testing in Software Engineering.",
+            "answer": "Tests complete integrated system."
+        },
+        {
+            "question_number": 89,
+            "question": "Explain Black Box Testing in Software Engineering.",
+            "answer": "Tests functionality without code knowledge."
+        },
+        {
+            "question_number": 90,
+            "question": "Explain White Box Testing in Software Engineering.",
+            "answer": "Tests internal code logic."
+        },
+        {
+            "question_number": 91,
+            "question": "Explain UML in Software Engineering.",
+            "answer": "Modeling language using diagrams like class and sequence diagrams."
+        },
+        {
+            "question_number": 92,
+            "question": "Explain SDLC in Software Engineering.",
+            "answer": "Defines requirement, design, development, testing, deployment, maintenance phases."
+        },
+        {
+            "question_number": 93,
+            "question": "Explain Waterfall Model in Software Engineering.",
+            "answer": "Linear sequential software development model."
+        },
+        {
+            "question_number": 94,
+            "question": "Explain Agile Model in Software Engineering.",
+            "answer": "Iterative development focusing on flexibility."
+        },
+        {
+            "question_number": 95,
+            "question": "Explain Scrum in Software Engineering.",
+            "answer": "Agile framework using sprints and stand-up meetings."
+        },
+        {
+            "question_number": 96,
+            "question": "Explain Requirement Gathering in Software Engineering.",
+            "answer": "Process of collecting user needs."
+        },
+        {
+            "question_number": 97,
+            "question": "Explain Feasibility Study in Software Engineering.",
+            "answer": "Evaluates project viability technically and economically."
+        },
+        {
+            "question_number": 98,
+            "question": "Explain Risk Management in Software Engineering.",
+            "answer": "Identifies and mitigates project risks."
+        },
+        {
+            "question_number": 99,
+            "question": "Explain Unit Testing in Software Engineering.",
+            "answer": "Tests individual modules."
+        },
+        {
+            "question_number": 100,
+            "question": "Explain Integration Testing in Software Engineering.",
+            "answer": "Tests interaction between modules."
+        }
+    ]
+}

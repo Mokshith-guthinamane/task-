@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview History - THAIYARI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .reports-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 20px 50px;
+            min-height: 100vh;
+        }
+
+        .reports-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .reports-header h1 {
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .reports-header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        .reports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .report-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .report-card:hover {
+            transform: translateY(-4px);
+            border-color: #4f46e5;
+            box-shadow: 0 15px 40px rgba(79, 70, 229, 0.3);
+        }
+
+        .report-header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .report-role {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .report-date {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .score-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+
+        .score-excellent {
+            background: rgba(34, 197, 94, 0.2);
+            color: #22c55e;
+            border: 1px solid rgba(34, 197, 94, 0.4);
+        }
+
+        .score-good {
+            background: rgba(234, 179, 8, 0.2);
+            color: #eab308;
+            border: 1px solid rgba(234, 179, 8, 0.4);
+        }
+
+        .score-fair {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+            border: 1px solid rgba(239, 68, 68, 0.4);
+        }
+
+        .report-stats {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-label {
+            color: #94a3b8;
+            font-size: 0.85rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-value {
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .report-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .action-btn {
+            flex: 1;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 2px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .empty-state-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .empty-state h2 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .empty-state p {
+            color: #94a3b8;
+            margin-bottom: 2rem;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 2rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateX(-4px);
+        }
+
+        .loading {
+            text-align: center;
+            padding: 3rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <div class="reports-container">
+        <a href="/" class="back-button">← Back to Home</a>
+
+        <div class="reports-header">
+            <h1>📋 Your Interview History</h1>
+            <p>Review your past interview performances and download detailed reports</p>
+        </div>
+
+        <div id="reports-loading" class="loading">
+            <div class="spinner"></div>
+            Loading your reports...
+        </div>
+
+        <div id="reports-grid" class="reports-grid" style="display: none;">
+            <!-- Reports will be loaded here via JavaScript -->
+        </div>
+
+        <div id="empty-state" class="empty-state" style="display: none;">
+            <div class="empty-state-icon">📝</div>
+            <h2>No Interview Reports Yet</h2>
+            <p>Complete your first mock interview to see your performance reports here</p>
+            <a href="/" class="cta-button">Start Your First Interview</a>
+        </div>
+    </div>
+
+    <script>
+        // Fetch and display reports
+        async function loadReports() {
+            try {
+                const response = await fetch('/api/reports');
+                const reports = await response.json();
+
+                document.getElementById('reports-loading').style.display = 'none';
+
+                if (reports.length === 0) {
+                    document.getElementById('empty-state').style.display = 'block';
+                    return;
+                }
+
+                document.getElementById('reports-grid').style.display = 'grid';
+                const grid = document.getElementById('reports-grid');
+
+                reports.forEach(report => {
+                    const card = createReportCard(report);
+                    grid.appendChild(card);
+                });
+            } catch (error) {
+                console.error('Error loading reports:', error);
+                document.getElementById('reports-loading').innerHTML = '❌ Error loading reports. Please try again.';
+            }
+        }
+
+        function createReportCard(report) {
+            const card = document.createElement('div');
+            card.className = 'report-card';
+
+            const percentage = report.percentage;
+            let scoreClass = 'score-fair';
+            if (percentage >= 80) scoreClass = 'score-excellent';
+            else if (percentage >= 60) scoreClass = 'score-good';
+
+            const date = new Date(report.created_at);
+            const formattedDate = date.toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            card.innerHTML = `
+                <div class="report-header-section">
+                    <div>
+                        <div class="report-role">${report.job_field}</div>
+                        <div class="report-date">${formattedDate}</div>
+                    </div>
+                    <div class="score-badge ${scoreClass}">
+                        ${percentage.toFixed(1)}%
+                    </div>
+                </div>
+
+                <div class="report-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value">${report.total_score} / ${report.max_score}</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Report ID</span>
+                        <span class="stat-value">#${report.id}</span>
+                    </div>
+                </div>
+
+                <div class="report-actions">
+                    <a href="/view_report/${report.id}" class="action-btn btn-primary">
+                        👁️ Detailed Report
+                    </a>
+                    <a href="/download_report/${report.id}" class="action-btn btn-secondary">
+                        📄 Download PDF
+                    </a>
+                </div>
+            `;
+
+            return card;
+        }
+
+        // Load reports on page load
+        loadReports();
+    </script>
+</body>
+
+</html>

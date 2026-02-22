@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thaiyari - AI Interview Mastery</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="logo-loader">
+                <div class="loader-ring"></div>
+                <div class="loader-ring"></div>
+                <div class="loader-ring"></div>
+                <span class="loader-text">THAIYARI</span>
+            </div>
+            <p class="loading-message">Preparing your AI interview experience...</p>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Progress Indicator -->
+    <div id="interview-progress" class="interview-progress hidden">
+        <div class="progress-content">
+            <span class="progress-label">Interview Progress</span>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <span class="progress-text" id="progress-text">0 / 0</span>
+        </div>
+    </div>
+
+    <!-- Achievement Toast -->
+    <div id="achievement-toast" class="achievement-toast hidden">
+        <div class="achievement-icon">🏆</div>
+        <div class="achievement-content">
+            <div class="achievement-title">Achievement Unlocked!</div>
+            <div class="achievement-desc" id="achievement-desc">Great job!</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="logo-container">
+            <div class="logo-glow"></div>
+            <img src="{{ url_for('static', filename='logo.jpeg') }}" alt="Thaiyari Logo" class="logo-img">
+        </div>
+        <span class="company-name">
+            <span class="company-name-gradient">Thaiyari</span>
+            <span class="company-tagline">AI Interview Mastery</span>
+        </span>
+        <div class="header-actions">
+            <button class="header-btn" id="about-btn">About</button>
+            <div id="auth-controls">
+                <button class="header-btn primary" id="signin-btn">Sign In</button>
+            </div>
+            <div id="user-controls" class="hidden">
+                <span id="user-display" class="user-greeting"></span>
+                <a href="/logout" class="header-btn outline-sm">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Authentication Modal -->
+    <div id="auth-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card auth-card">
+            <button class="close-modal" id="close-auth">&times;</button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Login</button>
+                <button class="auth-tab" data-tab="register">Register</button>
+            </div>
+
+            <div class="auth-forms">
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form">
+                    <h3>Welcome Back</h3>
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" id="login-username" placeholder="Enter your username" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="login-password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="cta-button mega">Sign In</button>
+                    <p class="auth-switch">Don't have an account? <a href="#" data-switch="register">Register</a></p>
+                </form>
+
+                <!-- Register Form -->
+                <form id="register-form" class="auth-form hidden">
+                    <h3>Create Account</h3>
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" id="reg-username" placeholder="Choose a username" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="reg-email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="reg-password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="cta-button mega">Register</button>
+                    <p class="auth-switch">Already have an account? <a href="#" data-switch="login">Login</a></p>
+                </form>
+            </div>
+            <div id="auth-error" class="error-msg hidden"></div>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="about-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card about-card">
+            <button class="close-modal" id="close-about">&times;</button>
+            <div class="about-header">
+                <div class="logo-container small">
+                    <img src="{{ url_for('static', filename='logo.jpeg') }}" alt="Thaiyari Logo" class="logo-img">
+                </div>
+                <h2>About Thaiyari</h2>
+            </div>
+            <div class="about-body">
+                <p class="about-mission"><strong>Thaiyari</strong> (Hindi for <em>Preparation</em>) is a next-generation
+                    AI platform designed to bridge the gap between education and employment.</p>
+                <div class="about-features-grid">
+                    <div class="grid-item">
+                        <span class="item-icon">🧠</span>
+                        <h4>LARA AI</h4>
+                        <p>Our proprietary Large Language Model tailored for behavioral and technical interviews.</p>
+                    </div>
+                    <div class="grid-item">
+                        <span class="item-icon">⚡</span>
+                        <h4>Real-time Analytics</h4>
+                        <p>Advanced natural language processing to grade communication and accuracy instantly.</p>
+                    </div>
+                    <div class="grid-item">
+                        <span class="item-icon">🌐</span>
+                        <h4>Mission</h4>
+                        <p>Empowering everyone to land their dream job through consistent, intelligent practice.</p>
+                    </div>
+                </div>
+                <p class="about-footer">Built with ❤️ for masters of their craft.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-content">
+
+            <h1 class="hero-title">
+                <span class="title-line">Master Your Interview</span>
+                <span class="title-line gradient-text">With LARA</span>
+            </h1>
+            <p class="hero-description">
+                Practice with our advanced AI bot that simulates real interviews.
+                Get real-time feedback, detailed scores, and model answers for top roles.
+            </p>
+            <div class="hero-cta-group">
+                <button id="get-started-btn" class="cta-button mega">
+                    <span>Start Your Journey</span>
+                    <span class="button-shine"></span>
+                </button>
+                <button id="show-tour-btn" class="cta-button outline">
+                    <span>Explore Features</span>
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Interviews</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Companies</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main App Area -->
+    <div class="app-container hidden" id="app-interface">
+
+        <!-- Setup Panel -->
+        <div id="setup-panel" class="setup-card glass-card">
+            <h2>📋 Configure Your Interview</h2>
+            <p class="setup-subtitle">Quick setup - just select your role to get started!</p>
+
+            <div class="form-group">
+                <label for="job-field" class="required-label">
+                    <span class="label-icon">💼</span> Select Your Role
+                    <span class="required-badge">Required</span>
+                </label>
+                <select id="job-field" class="form-select modern-select" required>
+                    <option value="" disabled selected>Choose your interview role...</option>
+                    <option value="Python">🐍 Python Developer</option>
+                    <option value="Java">☕ Java Developer</option>
+                    <option value="Software_Engineering">💻 Software Engineering</option>
+                </select>
+                <small class="form-hint">Select the position you're interviewing for</small>
+            </div>
+
+            <div class="form-group">
+                <label for="resume">
+                    <span class="label-icon">📄</span> Upload Resume
+                    <span class="optional-badge">Optional</span>
+                </label>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="resume" class="form-control file-input" accept=".pdf,.doc,.docx">
+                    <div class="file-upload-placeholder">
+                        <span class="upload-icon">📎</span>
+                        <span>Choose file or drag and drop</span>
+                    </div>
+                </div>
+                <small class="form-hint">PDF, DOC, or DOCX - Helps personalize your interview</small>
+            </div>
+
+            <div class="form-group">
+                <label for="job-desc">
+                    <span class="label-icon">📝</span> Job Description
+                    <span class="optional-badge">Optional</span>
+                </label>
+                <textarea id="job-desc" class="form-control modern-textarea" rows="4"
+                    placeholder="Paste the job description here for more targeted questions..."></textarea>
+                <small class="form-hint">Adds context for more relevant interview questions</small>
+            </div>
+
+            <button id="start-btn" class="cta-button mega" style="width: 100%;">
+                <span>Begin Interview</span>
+                <span class="button-arrow">→</span>
+            </button>
+        </div>
+
+        <!-- Chat Panel -->
+        <div id="chat-panel" class="chat-wrapper glass-card hidden">
+            <div class="card-glow"></div>
+            <div class="chat-header">
+                <div class="chat-header-left">
+                    <div class="ai-avatar-wrapper">
+                        <div class="ai-avatar pulse">
+                            <span>🤖</span>
+                        </div>
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div class="chat-header-info">
+                        <h3>LARA AI Interviewer</h3>
+                        <span class="status-text">Active • Listening</span>
+                    </div>
+                </div>
+                <div class="chat-timer" id="chat-timer">00:00</div>
+            </div>
+
+            <div id="chat-window" class="chat-window">
+                <!-- Messages go here -->
+            </div>
+
+            <div class="input-area">
+                <div id="voice-visualizer" class="voice-visualizer hidden">
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                </div>
+                <textarea id="user-input" class="form-control modern-input" rows="1"
+                    placeholder="Type your answer..."></textarea>
+                <button id="mic-btn" class="icon-button mic-button" title="Voice Input">
+                    <span class="mic-icon">🎤</span>
+                    <span class="mic-pulse"></span>
+                </button>
+                <button id="send-btn" class="cta-button send-button">
+                    <span>Send</span>
+                    <span class="send-icon">➤</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Results Panel -->
+        <div id="results-panel" class="results-container glass-card hidden">
+            <div class="card-glow"></div>
+            <div class="results-header">
+                <h2>📊 Interview Performance Report</h2>
+                <div class="header-badges">
+                    <span class="badge" id="result-date">Today</span>
+                    <span class="badge primary" id="result-role">Role</span>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Score Card -->
+                <div class="stat-card score-card">
+                    <h3>Overall Score</h3>
+                    <div class="score-circle-wrapper">
+                        <svg class="score-circle-svg" viewBox="0 0 200 200">
+                            <defs>
+                                <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4f46e5;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="score-bg-circle" cx="100" cy="100" r="90" />
+                            <circle class="score-progress-circle" id="score-circle" cx="100" cy="100" r="90" />
+                            <text x="100" y="95" class="score-percentage" id="score-percentage">0%</text>
+                            <text x="100" y="120" class="score-label-text" id="score-points">0 / 0</text>
+                        </svg>
+                    </div>
+                    <div class="score-grade" id="score-grade">Calculating...</div>
+                </div>
+
+                <!-- Insights Card -->
+                <div class="stat-card insights-card">
+                    <h3>Key Insights</h3>
+                    <div class="insights-grid">
+                        <div class="insight-box">
+                            <div class="insight-icon">📝</div>
+                            <div class="insight-value" id="total-q">0</div>
+                            <div class="insight-label">Questions</div>
+                        </div>
+                        <div class="insight-box success">
+                            <div class="insight-icon">✅</div>
+                            <div class="insight-value" id="correct-q">0</div>
+                            <div class="insight-label">Strong</div>
+                        </div>
+                        <div class="insight-box warning">
+                            <div class="insight-icon">⚠️</div>
+                            <div class="insight-value" id="improve-q">0</div>
+                            <div class="insight-label">Improve</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="action-buttons">
+                <button onclick="location.reload()" class="cta-button mega">
+                    <span>New Interview</span>
+                    <span class="button-icon">🔄</span>
+                </button>
+                <button id="view-details-btn" class="cta-button outline">
+                    <span>Detailed Report</span>
+                    <span class="button-icon">👁️</span>
+                </button>
+                <button id="download-report-btn" class="cta-button outline">
+                    <span>Download PDF</span>
+                    <span class="button-icon">📥</span>
+                </button>
+                <button onclick="window.location.href='/reports'" class="cta-button outline">
+                    <span>View History</span>
+                    <span class="button-icon">📋</span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Feature Tour Modal -->
+    <div id="tour-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card tour-card">
+            <button class="close-modal" id="close-tour">&times;</button>
+
+            <div class="tour-carousel">
+                <!-- Slide 1: AI Simulation -->
+                <div class="tour-slide" data-slide="1">
+                    <div class="tour-visual">🤖</div>
+                    <h3>AI Interview Simulation</h3>
+                    <p>Experience realistic, real-time interviews with LARA, our advanced AI bot that adapts to your job
+                        role and experience level.</p>
+                </div>
+
+                <!-- Slide 2: Real-time Feedback -->
+                <div class="tour-slide hidden" data-slide="2">
+                    <div class="tour-visual">⚖️</div>
+                    <h3>Real-time Feedback</h3>
+                    <p>Get instant assessment of your answers. We analyze your communication, technical accuracy, and
+                        provide ideal model answers.</p>
+                </div>
+
+                <!-- Slide 3: Performance Reports -->
+                <div class="tour-slide hidden" data-slide="3">
+                    <div class="tour-visual">📊</div>
+                    <h3>Detailed Reports</h3>
+                    <p>Receive a comprehensive breakdown of your entire interview, with scores and actionable feedback
+                        for every single question.</p>
+                </div>
+
+                <!-- Slide 4: PDF Export -->
+                <div class="tour-slide hidden" data-slide="4">
+                    <div class="tour-visual">📄</div>
+                    <h3>PDF Export & History</h3>
+                    <p>Download professional PDF reports to track your progress over time and keep a complete archive of
+                        your preparation history.</p>
+                </div>
+            </div>
+
+            <div class="tour-controls">
+                <div class="tour-dots">
+                    <span class="tour-dot active" data-slide="1"></span>
+                    <span class="tour-dot" data-slide="2"></span>
+                    <span class="tour-dot" data-slide="3"></span>
+                    <span class="tour-dot" data-slide="4"></span>
+                </div>
+                <button id="next-tour-btn" class="cta-button">Next Feature →</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='advanced-features.js') }}"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        // Hero -> App transition
+        document.getElementById('get-started-btn').addEventListener('click', () => {
+            document.getElementById('hero').classList.add('hidden');
+            document.getElementById('app-interface').classList.remove('hidden');
+            document.getElementById('app-interface').classList.add('fade-in');
+        });
+
+        // Chat Timer
+        let timerSeconds = 0;
+        let timerInterval;
+        function startTimer() {
+            timerInterval = setInterval(() => {
+                timerSeconds++;
+                const mins = Math.floor(timerSeconds / 60).toString().padStart(2, '0');
+                const secs = (timerSeconds % 60).toString().padStart(2, '0');
+                const timerEl = document.getElementById('chat-timer');
+                if (timerEl) timerEl.textContent = `${mins}:${secs}`;
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>
